@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    background-color: #1F2937;
+    padding: 0px 200px;
+    color: #F9faf8;
+    padding-bottom: 80px;
+
+}
+
+.hero-header {
+    display: flex;
+    padding: 16px 0;
+    justify-content: space-between;
+    margin-bottom: 80px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+a {
+    color: #E5E7EB;
+    margin-left: 16px;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.hero-content-left {
+    max-width: 500px;
+}
+
+.hero-title {
+    margin-bottom: 12px;
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.hero-paragraph {
+    margin-bottom: 24px;
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.hero-button {
+    background-color: #3882f6;
+    color: #F9faf8;
+    padding: 8px 28px;
+    border-radius: 8px;
+    border: 0;
+    font-size: 18px;
+}
+
+.hero-image {
+    width: 400px;
+    height: auto;
+}
+
+
+/* Features */
+
+.features {
+    padding: 60px;
+    text-align: center;
+    color: #1f2937;
+}
+
+.features-title {
+    font-size: 36px;
+    margin-bottom: 60px;
+}
+
+.info {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+}
+
+.card-image {
+    width: 100px;
+    height: auto;
+}
